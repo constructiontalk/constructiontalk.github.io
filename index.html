@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CONSTRUCTION TALK — Learn, Share, Grow. Quantity surveying, construction knowledge, material calculators and cost estimation resources.">
+<title>CONSTRUCTION TALK | Learn · Share · Grow</title>
+<style>
+:root{--navy:#082f68;--navy2:#0b438d;--blue:#145ba8;--yellow:#ffc928;--pale:#edf4ff;--ink:#10294d;--muted:#61738e;--line:#dbe5f2;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f5f8fd;line-height:1.55}
+a{color:inherit;text-decoration:none}.top{background:#fff;padding:15px clamp(18px,5vw,76px);display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;border-bottom:4px solid var(--yellow)}
+.brand{font-size:clamp(23px,3vw,34px);font-weight:900;letter-spacing:.4px;color:var(--navy);line-height:1.12}.brand span{color:#e4a900}.tagline{font-size:13px;letter-spacing:2px;font-weight:700;color:var(--blue)}.top-note{font-weight:700;color:var(--blue);font-style:italic}
+.nav{background:var(--navy);padding:0 clamp(12px,5vw,76px);display:flex;gap:4px;flex-wrap:wrap;position:sticky;top:0;z-index:5;box-shadow:0 3px 10px #092d5a22}.nav a{color:#fff;padding:14px 16px;font-weight:700;font-size:14px}.nav a:hover,.nav a.active{background:var(--yellow);color:var(--navy)}
+.hero{background:linear-gradient(115deg,#082f68 0%,#0c4a91 58%,#1767b6 100%);color:#fff;padding:clamp(50px,7vw,92px) clamp(20px,6vw,90px);position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:420px;height:420px;border:55px solid #ffffff0b;border-radius:50%;right:-100px;top:-150px}.hero-inner{max-width:1250px;margin:auto;position:relative;z-index:1}.eyebrow{display:inline-block;background:#ffffff18;border:1px solid #ffffff55;border-radius:30px;padding:7px 14px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#ffe17b}.hero h1{font-size:clamp(36px,5.5vw,66px);line-height:1.08;margin:20px 0 16px;max-width:800px}.hero h1 span{color:var(--yellow)}.hero p{font-size:clamp(16px,2vw,19px);max-width:690px;color:#e5efff;margin:0 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;border-radius:8px;padding:13px 20px;font-weight:800;font-size:14px;border:2px solid transparent}.btn-yellow{background:var(--yellow);color:var(--navy)}.btn-outline{border-color:#ffffffa8;color:#fff}.btn:hover{transform:translateY(-1px);filter:brightness(.97)}
+.searchbar{background:#fff;padding:20px;box-shadow:0 4px 14px #0b356018}.search-inner{max-width:850px;margin:auto;display:flex;gap:10px}.search-inner input{flex:1;min-width:0;border:1px solid #cbd8e9;border-radius:8px;padding:14px 16px;font-size:15px}.search-inner button{border:0;border-radius:8px;background:var(--yellow);color:var(--navy);font-weight:800;padding:0 22px;cursor:pointer}
+.container{max-width:1250px;margin:0 auto;padding:54px 20px}.section-head{text-align:center;margin-bottom:30px}.kicker{font-size:12px;text-transform:uppercase;letter-spacing:2px;color:#b17f00;font-weight:900}.section-head h2{font-size:clamp(26px,3vw,36px);color:var(--navy);margin:6px 0}.section-head p{color:var(--muted);margin:0 auto;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:23px;box-shadow:0 5px 18px #123b6b0b;transition:.18s}.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px #123b6b17}.ico{width:48px;height:48px;border-radius:12px;background:#fff2bf;color:var(--navy);display:grid;place-items:center;font-size:24px;margin-bottom:15px}.card h3{margin:0 0 7px;color:var(--navy);font-size:19px}.card p{margin:0 0 16px;color:var(--muted);font-size:14px}.more{font-weight:800;color:#0b55a5;font-size:14px}.featured{background:linear-gradient(120deg,#eaf2ff,#fff);border:1px solid #cbdcf3;border-radius:16px;padding:30px;display:grid;grid-template-columns:1.2fr .8fr;gap:25px;align-items:center}.featured h2{color:var(--navy);font-size:29px;margin:8px 0}.featured p{color:var(--muted)}.feature-art{background:var(--navy);border-radius:14px;min-height:190px;display:grid;place-items:center;color:var(--yellow);font-size:72px;font-weight:900;position:relative;overflow:hidden}.feature-art:after{content:"";position:absolute;width:180px;height:180px;border:22px solid #ffffff16;border-radius:50%;right:-45px;bottom:-90px}
+.band{background:var(--navy);color:#fff}.band .container{padding-top:42px;padding-bottom:42px}.band h2{font-size:30px;margin:0 0 8px}.band p{color:#dce9fb;max-width:750px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}.stat{padding:18px;border:1px solid #ffffff38;border-radius:10px;background:#ffffff0b}.stat strong{display:block;color:var(--yellow);font-size:20px}.stat span{font-size:13px;color:#e1ebfa}
+.footer{background:#061f45;color:#d9e5f5;padding:35px 20px}.foot-inner{max-width:1250px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.footer .brand{color:#fff;font-size:23px}.footer p{font-size:13px;color:#b8c9df}.foot-links{display:flex;gap:18px;flex-wrap:wrap;font-size:13px}.copyright{max-width:1250px;margin:22px auto 0;border-top:1px solid #ffffff25;padding-top:16px;font-size:12px;color:#9db2ce}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.featured{grid-template-columns:1fr}.feature-art{min-height:130px}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.nav a{padding:11px 10px;font-size:13px}.search-inner{flex-direction:column}.search-inner button{padding:13px}.top-note{display:none}.hero{padding-top:45px;padding-bottom:50px}.container{padding-top:40px;padding-bottom:40px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div><div class="brand">CONSTRUCTION <span>TALK</span></div><div class="tagline">LEARN · SHARE · GROW</div></div>
+  <div class="top-note">Build Smarter · Plan Better</div>
+</header>
+<nav class="nav">
+  <a class="active" href="index.html">Home</a>
+  <a href="#about">About</a>
+  <a href="#knowledge">QS Knowledge</a>
+  <a href="material-calculator.html">Material Calculator</a>
+  <a href="#resources">BOQ Resources</a>
+  <a href="#contact">Contact</a>
+</nav>
+<section class="hero">
+  <div class="hero-inner">
+    <span class="eyebrow">YOUR CONSTRUCTION KNOWLEDGE PLATFORM</span>
+    <h1>BUILD YOUR KNOWLEDGE.<br><span>BUILD YOUR FUTURE.</span></h1>
+    <p>Explore Quantity Surveying, construction technology, material calculations and cost estimation resources — all in one place.</p>
+    <div class="actions"><a class="btn btn-yellow" href="#knowledge">EXPLORE KNOWLEDGE</a><a class="btn btn-outline" href="material-calculator.html">OPEN MATERIAL CALCULATOR</a></div>
+  </div>
+</section>
+<div class="searchbar"><form class="search-inner" action="https://www.google.com/search" method="get" target="_blank"><input type="search" name="q" placeholder="Search construction and quantity surveying knowledge..." aria-label="Search Google"><button type="submit">Google Search</button></form></div>
+<main>
+<section class="container" id="about">
+  <div class="section-head"><span class="kicker">Welcome</span><h2>Welcome to CONSTRUCTION TALK</h2><p>Learn, Share, Grow. Our aim is to make construction and Quantity Surveying knowledge accessible to students, professionals and the wider construction industry.</p></div>
+  <div class="featured"><div><span class="kicker">Start exploring</span><h2>Practical knowledge for better construction decisions</h2><p>From measurement and BOQ preparation to material quantities and project cost planning, explore practical resources designed to support your learning and work.</p><a class="btn btn-yellow" href="#resources">EXPLORE OUR RESOURCES</a></div><div class="feature-art">CT</div></div>
+</section>
+<section class="container" id="knowledge">
+  <div class="section-head"><span class="kicker">Explore the platform</span><h2>What would you like to learn today?</h2><p>Choose a knowledge area to get started. More articles, tools and resources can be added as the platform grows.</p></div>
+  <div class="grid">
+    <article class="card"><div class="ico">📐</div><h3>Quantity Surveying</h3><p>Explore measurement principles, taking-off, BOQ preparation and quantity surveying practices.</p><a class="more" href="#resources">Explore QS Knowledge →</a></article>
+    <article class="card"><div class="ico">🧮</div><h3>Material Calculator</h3><p>Estimate concrete, masonry, plaster, tiles, paint, excavation, roofing and construction costs.</p><a class="more" href="material-calculator.html">Open Calculator →</a></article>
+    <article class="card"><div class="ico">💰</div><h3>Cost Estimation</h3><p>Understand construction rates, material costs, labour allowances and project estimates.</p><a class="more" href="#resources">Explore Cost Estimation →</a></article>
+    <article class="card"><div class="ico">📋</div><h3>BOQ Resources</h3><p>Learn about BOQ structure, descriptions, units, measurement and pricing.</p><a class="more" href="#resources">Explore BOQ Resources →</a></article>
+    <article class="card"><div class="ico">🏗️</div><h3>Construction Technology</h3><p>Discover building elements, construction methods, materials and site practices.</p><a class="more" href="#resources">Explore Construction →</a></article>
+    <article class="card"><div class="ico">📊</div><h3>Project Planning</h3><p>Learn about work programmes, construction sequences, progress and project controls.</p><a class="more" href="#resources">Explore Project Planning →</a></article>
+  </div>
+</section>
+<section class="band" id="resources"><div class="container">
+  <span class="kicker" style="color:#ffda55">Our purpose</span><h2>Learn. Share. Grow.</h2><p>CONSTRUCTION TALK is being developed as a practical knowledge hub for the construction community. We will continue adding useful calculators, learning materials, BOQ resources and professional development content.</p>
+  <div class="stats"><div class="stat"><strong>Learn</strong><span>Build your technical knowledge</span></div><div class="stat"><strong>Share</strong><span>Exchange ideas and experience</span></div><div class="stat"><strong>Grow</strong><span>Develop your professional skills</span></div><div class="stat"><strong>Build</strong><span>Apply knowledge in practice</span></div></div>
+</div></section>
+<section class="container" id="contact"><div class="section-head"><span class="kicker">Keep learning</span><h2>Start with the Material Calculator</h2><p>Try the calculator to estimate common construction material quantities using metric units.</p><a class="btn btn-yellow" href="material-calculator.html">GO TO MATERIAL CALCULATOR</a></div></section>
+</main>
+<footer class="footer"><div class="foot-inner"><div><div class="brand">CONSTRUCTION <span>TALK</span></div><p>LEARN · SHARE · GROW<br>Build Smarter · Plan Better</p></div><div class="foot-links"><a href="index.html">Home</a><a href="#about">About</a><a href="#knowledge">QS Knowledge</a><a href="material-calculator.html">Material Calculator</a><a href="#resources">BOQ Resources</a></div></div><div class="copyright">© CONSTRUCTION TALK. All rights reserved.</div></footer>
+</body>
+</html>
